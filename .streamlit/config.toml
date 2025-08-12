@@ -1,0 +1,15 @@
+[theme]
+base="light"
+primaryColor="#0F766E"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F6F6F6"
+textColor="#0F172A"
+
+[server]
+headless = true
+
+[client]
+toolbarMode = "auto"
+
+[ui]
+hideTopBar = false

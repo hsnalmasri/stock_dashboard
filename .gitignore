@@ -1,0 +1,10 @@
+# venv
+svenv/
+# python
+__pycache__/
+*.pyc
+# streamlit
+.streamlit/secrets.toml
+# OS / IDE
+.DS_Store
+.vscode/
